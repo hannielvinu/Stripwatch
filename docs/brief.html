@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../frontend/fonts.css"><style>
+@page{size:A4;margin:0}body{margin:0;font:11.5pt/1.5 Inter,sans-serif;color:#102a29}
+.p{width:210mm;height:297mm;box-sizing:border-box;padding:16mm 16mm;page-break-after:always;position:relative}
+h1{font:800 30pt/1.1 Poppins;margin:0;color:#0b3d3a}h2{font:700 14pt Poppins;color:#0b3d3a;margin:14px 0 6px}
+.k{display:inline-block;background:#f4b740;font-weight:700;padding:3px 10px;border-radius:99px;font-size:10pt;margin-bottom:8px}
+.band{background:linear-gradient(135deg,#0b3d3a,#135f57);color:#fff;border-radius:14px;padding:14px 18px;margin:12px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.band b{display:block;font:800 22pt/1 Poppins;color:#ffd98a}.band span{font-size:9pt}
+table{border-collapse:collapse;width:100%;font-size:10pt}td,th{border-bottom:1px solid #d9dfdc;padding:5px 6px;text-align:left;vertical-align:top}th{color:#4d625f}
+.flow{display:flex;gap:6px;align-items:center;margin:8px 0;font-size:9.5pt}.flow div{background:#e7f3f0;border:1.5px solid #0f766e;border-radius:10px;padding:7px 8px;text-align:center;flex:1}.flow i{color:#0f766e;font-style:normal;font-weight:800}
+.f{position:absolute;bottom:10mm;left:16mm;right:16mm;font-size:8.5pt;color:#4d625f}ul{margin:4px 0;padding-left:18px}
+</style></head><body>
+<div class="p"><span class="k">IDEA BRIEF · Campus to Cloud Hackathon (AWS × Techfest IIT Bombay)</span>
+<h1>Stripwatch</h1><div style="font:600 14pt Poppins;color:#0f766e">The medicine recall India never had</div>
+<div class="band"><div><b>3,823</b><span>failed-batch records from 26 monthly government lists</span></div><div><b>97.1%</b><span>still in date when the list came out</span></div><div><b>13 mo</b><span>median shelf life left: still in homes</span></div><div><b>2,443</b><span>flagged batches still in date today</span></div></div>
+<h2>The problem</h2><p>Every month India's medicine regulator (CDSCO) and state labs publish batches that failed quality tests, or were fake or contaminated. India has no binding recall law, and the lists are long government tables, so the families who already bought those medicines are never told. Example: Coldrif cough syrup batch SR-13, adulterated with diethylene glycol and linked to child deaths in 2025, was listed with 18 months of shelf life left.</p>
+<h2>Who it is for</h2><p>Every Indian household with a medicine box: parents giving a child syrup, elders on daily BP, thyroid or diabetes tablets, and the son or daughter in another city who looks after them.</p>
+<h2>The insight</h2><p>A batch is flagged about 9 months after it is made, when it is already at home. "Check before you buy" is too early: on the day you buy, it is almost never on a list. So Stripwatch does not just check once. It keeps watching.</p>
+<h2>How it works</h2><div class="flow"><div>📷 One photo of the medicine box</div><i>→</i><div>AI reads each strip's name, batch, expiry</div><i>→</i><div>Rules check every government list since 2024</div><i>→</i><div>Box saved; checked again every morning</div><i>→</i><div>🔔 Family warned in English, Hindi or Tamil, read aloud</div></div>
+<p>No app to install, no login, no name or illness stored. A WhatsApp link lets family share one box. Results never say "safe" and never say "stop your medicine": they say "show your chemist or doctor before the next dose and ask for a different batch", with the government source linked.</p>
+<h2>Impact</h2><ul><li>Turns a government list nobody reads into a warning that reaches the home, every month, for the whole shelf life of the medicine.</li><li>Serves elders (big text, voice), rural users (cheap phone, no install), low-vision users (voice guide) and three languages.</li><li>Why the majority should care: every family keeps a medicine box, and none of them knows whether a batch in it has failed.</li></ul>
+<div class="f">Data: CDSCO monthly NSQ / spurious alerts, Jun 2024 – Oct 2026 · Code: github.com/hannielvinu/Stripwatch · Not medical advice.</div></div>
+<div class="p"><span class="k">BUILD SUMMARY</span><h1 style="font-size:24pt">How Stripwatch runs on AWS</h1>
+<div class="flow"><div>Phone browser<br>PWA, 3 languages</div><i>→</i><div>CloudFront<br>site + /api</div><i>→</i><div>API Gateway<br>HTTP API</div><i>→</i><div>Lambda (API)</div><i>→</i><div>Bedrock Nova · S3 index · DynamoDB · Polly</div></div>
+<div class="flow"><div>EventBridge Scheduler<br>06:30 IST daily</div><i>→</i><div>Lambda (ingest)</div><i>→</i><div>Fetch new government lists</div><i>→</i><div>S3 index + DynamoDB watch keys</div><i>→</i><div>SES email alert</div></div>
+<table><tr><th>AWS service</th><th>What it does</th><th>Why this service</th></tr>
+<tr><td>Amazon Bedrock (Nova Lite)</td><td>Reads name, batch and dates from the photo</td><td>Multimodal small-print reading, pay per photo; model fallback chain</td></tr>
+<tr><td>AWS Lambda (Python, arm64)</td><td>API and daily ingest</td><td>Zero cost when idle</td></tr>
+<tr><td>API Gateway HTTP API</td><td>HTTPS API with throttling</td><td>Cheapest front for Lambda</td></tr>
+<tr><td>Amazon S3</td><td>Versioned failed-batch index; website files</td><td>Whole index cached in memory by ETag: instant matching</td></tr>
+<tr><td>Amazon DynamoDB</td><td>Medicine boxes, reverse batch watches, alerts</td><td>A new list finds every family owning a batch in one query</td></tr>
+<tr><td>EventBridge Scheduler</td><td>Daily check of the regulator's lists</td><td>Timezone-aware schedule</td></tr>
+<tr><td>Amazon SES · Amazon Polly</td><td>Alert email · spoken results (en-IN, hi-IN)</td><td>Reach families and elders</td></tr>
+<tr><td>CloudFront + OAC</td><td>HTTPS, caching, one origin, security headers</td><td>Private buckets, no CORS</td></tr></table>
+<h2>Development process</h2><ul><li>Collected 43 monthly list tables and 6 original PDFs; wrote an HTML and PDF-layout parser. Parser recall vs each list's stated count: 99.8% (36 of 41 exact); PDF vs HTML agreement on central-lab lists: 96/96.</li>
+<li>Matching is deterministic code, not AI: exact normalised batch + product or expiry agreement = match; look-alike characters (O/0, S/5) only give "possible". 42 unclear PDF rows held for review rather than guessed.</li>
+<li>37 automated tests (parsing, matching, alert loop, API). One-command deploy (deploy.sh) with a live self-test of Bedrock, Polly and the index.</li>
+<li>Safety: no login, box link is a hashed secret, consent before saving, fixed safe wording, government source on every result.</li></ul>
+<h2>Honest limits</h2><p>Photo-reading accuracy on real foil strips is not yet measured; users confirm each batch read. SES starts in sandbox mode (alerts always show on the box page). Polly has no Tamil voice (the phone's voice is used).</p>
+<div class="f">Repository: github.com/hannielvinu/Stripwatch · Region: ap-south-1 (Mumbai) · AWS Free Tier</div></div>
+</body></html>
