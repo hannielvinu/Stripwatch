@@ -1,0 +1,467 @@
+{
+ "fetched": "2026-11-28",
+ "sources": [
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-finds-93-medicines-samples-substandard-key-antibiotics-chronic-drugs-affected-163340",
+   "file": "88c5f40fa465d6a0b9a79a5cb06113d1.html",
+   "sha256": "7b277c764908bd94fa59a325ab706cc21523a06510db8867dd714b498dc09051"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/cdsco-state-drug-alert-132-drug-batches-including-telmisartan-azithromycin-fail-quality-tests-175704",
+   "file": "eec95f4f83d2dd16d28484373560b82d.html",
+   "sha256": "a6b83c20cb7c60de0ff8fe66666c710431dd1d274ae438c4381710bddc83e6ca"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/state-drug-alert-141-medicine-samples-including-mankinds-telmisartan-fail-cdsco-quality-tests-in-november-161259",
+   "file": "d55c0d7b594a18cd409a7dbe3c66d2bb.html",
+   "sha256": "a1776cf33801f3b78fda8f55af7d5d565f740429758c1d4005b0f4116fa1b404"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/state-drug-alert-azithromycin-cefixime-among-191-drug-samples-flagged-by-cdsco-for-quality-failures-in-august-180004",
+   "file": "bd4c0056cfe99e313ffd0d8030a2e105.html",
+   "sha256": "e8f834fcd97423afb95cf51b261e1d6bb559ad57e36b6804506a34aaae06466b"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/state-drug-alert-cdsco-flags-78-nsq-spurious-misbranded-drug-samples-in-april-quality-checks-171331",
+   "file": "a3d899930048c2720d0df48161e57f35.html",
+   "sha256": "b809938c3b13a04169ebdf34ad1fd134b231751032f615b405f3f9d112d68e8b"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/state-drug-alert-from-antibiotics-to-antihypertensives-134-samples-found-nsq-in-february-audit-167283",
+   "file": "3b5b929b60667d68e02780d0680cf8ca.html",
+   "sha256": "79b05dc7e4554988021eab112b91e6dae8071ed7a41e06ab1975af8ca2f91997"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/state-drug-alert-111-batches-including-paracetamol-telmisartan-fail-cdsco-quality-tests-173683",
+   "file": "1abca1e7078bea1ebe1691bade764d63.html",
+   "sha256": "7ceeeadd570bdcb384e68ab7dcbef5057ac72183b6ef540296d8d4ff64013c7a"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/state-drug-alert-141-medicine-samples-fail-cdsco-quality-tests-in-march-169365",
+   "file": "e388399d94c3c4702b3b6495b72f99c4.html",
+   "sha256": "03ca4350682757a8d0ab47b1ca4584f0ac13b3740f73e63beb39e1b6e329a13e"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/state-drug-alert-147-medicine-samples-fail-cdsco-quality-tests-in-january-2026-165395",
+   "file": "d5c9bd682a7a5b6ffa1c8700cdd49e3a.html",
+   "sha256": "20192368e8927ea7fb81a024b7fdef35e0eaeb56d4eb1cb3a2d9459d199319f1"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/state-drug-alert-287-batches-including-azithromycin-pantoprazole-cefixime-fail-cdsco-quality-tests-184065",
+   "file": "45ffd5e3ec0f828d486cdaa4d2105fea.html",
+   "sha256": "9ba317f844845eb7e58d9103aff62707b56a6a21a8ae18303ec7afed99f81b88"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/state-drug-alert-cdsco-flags-288-samples-including-thyrox-mounjaro-as-nsq-in-september-181964",
+   "file": "f2d9960272b2b7a529baa09cbf6ad5a9.html",
+   "sha256": "e5f38e2f400969c97bfb5de5c0c82c799e25f5eb0accaf6671c130b12ecf34fd"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-flags-37-drug-batches-including-oxytocin-pregabalin-as-nsq-183994",
+   "file": "ec5b89de4a8201eb747e127e86d2460f.html",
+   "sha256": "52a43c88d546b05385ed8ae2cc400b6f0bd5f417e0d0079abe39a774cc4af478"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-flags-46-drug-batches-including-thyroxine-amoxycillin-clavulanate-as-nsq-in-may-2026-173615",
+   "file": "49e850ba3c66989726ffa6b1ca5df06e.html",
+   "sha256": "7d76550d76f67e957a60977f7d69c11d00a2a497216f9244ee046bdc6ffae734"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/42-drug-batches-including-paracetamol-metformin-fail-cdsco-quality-tests-in-april-171235",
+   "file": "8227487fc0754287556c3b91a30b5a70.html",
+   "sha256": "7f52d921b4f7abb96093071be430ecc20f9ac349e663ac43135130e0ae8ab726"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/cdsco-drug-alert-40-batches-including-paracetamol-telmisartan-metformin-ibuprofen-fail-quality-tests-in-july-177800",
+   "file": "d45764c521aeacc41b92d73b45c29815.html",
+   "sha256": "45751d037291acc81c14f38fc7e559a64f4c0a652a77a3fb49072148eacb2274"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/cdsco-flags-buprenorphine-injection-batch-as-purportedly-spurious-probe-underway-177715",
+   "file": "871a87e92eff1edc42cee35874b71481.html",
+   "sha256": "c30ef7f4a075ea652498dbe778831aa2ef94d15b330ea52acfc604c35035401e"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/cdsco-flags-telma-am-batch-as-purportedly-spurious-manufacturer-denies-making-it-179924",
+   "file": "1301948771c8142ea496800d6de3d2fb.html",
+   "sha256": "cbe855a1af9dfed67f2aa6330ef33a1971509e442c355c52c17ba3672d4c3bf0"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/cdsco-probes-two-suspected-spurious-antibiotic-batches-of-cefixime-amoxycillin-clavulanate-175635",
+   "file": "4c8aeecb32ca38597a6b35f8ed98c373.html",
+   "sha256": "af0c519ff94b74830e7f1464011cdbaf3c1babd389f87d3e2199845573fdf0da"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/nsq-alert-42-drug-surgical-product-samples-fail-cdsco-quality-tests-in-september-181886",
+   "file": "29e235b71ff9369b46515b18691cf8fb.html",
+   "sha256": "a1f9ab47de051e5da84187d0cd9c03001ce0c937572ce3a472b20e95b66cc435"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/27-formulations-declared-not-of-standard-quality-7-misbranded-cdsco-alert-based-on-state-data-138993",
+   "file": "83a6c035ee5446e4e8e4be5d51407a27.html",
+   "sha256": "42feb84459dd56b72aeb3f1aa800ef7cbc15ceb794953795880841b00e0442ae"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/29-drug-batches-including-haloperidol-amikacin-rabeprazole-fail-cdsco-quality-tests-179785",
+   "file": "89e798f76dc349804e270cfe6ba912b3.html",
+   "sha256": "a18c7bf96ee0816fedb5e249bc44f011f19e061a2134b77d666ce1f803593332"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/30-formulations-declared-not-of-standard-quality-as-per-data-provided-by-states-cdsco-drug-alert-132145",
+   "file": "6e6cbc48c2d9e3963b21b1cca06b0d18.html",
+   "sha256": "f271e770a24cb32bdc5299df1925ba6cd7e0e6e8c7bb2b28eb0028947f286d66"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/5-formulations-declared-as-spurious-including-sun-pharmas-ursocol-300-glenmarks-telma-h-135517",
+   "file": "c27ceb1026b6023a4330fd67141b53e0.html",
+   "sha256": "80d146b3d3691142b311dfe256ef13674e03d98e63faf0ef9ef24843d45c07c6"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/56-formulations-declared-not-of-standard-quality-as-per-data-provided-by-states-cdsco-drug-alert-146149",
+   "file": "cc19d970a1c503498659c8407f51fd72.html",
+   "sha256": "98e42ba8f7b5c37a924b612549ecc8f771e03a78c3a5af11a3999a32f702e17b"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/61-formulations-declared-not-of-standard-quality-as-per-data-provided-by-states-cdsco-drug-alert-147492",
+   "file": "b3228ce83fef69bab87eb0dc6ae48898.html",
+   "sha256": "a112f76a114e5a047ea6a1061723a1ceed162df8b9cb7391c67a422db4f8794d"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/84-formulations-declared-not-of-standard-quality-as-per-data-provided-by-states-cdsco-drug-alert-142228",
+   "file": "150321267771f2baa97196f9e6fd18ca.html",
+   "sha256": "9124c0aa504c8ed0f477fab00426e8f78ff904f4d33ed55074c7fc5c4a0d4e7c"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/93-formulations-declared-not-of-standard-quality-as-per-data-provided-by-states-cdsco-drug-alert-144167",
+   "file": "ea853be03c1d802bbc392e6eaca20508.html",
+   "sha256": "aa73993c51255b2e90b25823216347f022fe22faed2f1babebb4cd5dd25c2d3c"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/antibiotic-killmed-625-lb-fails-quality-test-no-clavulanic-acid-found-declared-seriously-substandard-168931",
+   "file": "78b783734004827bf230e723b3a294f5.html",
+   "sha256": "789ffdbf9aa3df2ebbe78cf48968a0759eb46a0af96ecaa0887bec488a035978"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/azithromycin-ofloxacin-combos-among-3-drug-batches-flagged-as-purportedly-spurious-by-cdsco-165368",
+   "file": "e4bb9839b0c641ca2671066cc6332430.html",
+   "sha256": "2c848173855597e2bf633e7ffb7ed768c1202147e88c8530a041f6ccb4d3b162"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/batch-of-telma-am-earlier-classified-as-nsq-now-flagged-as-spurious-147303",
+   "file": "699b4af39109e5503a57d70a7118d313.html",
+   "sha256": "43c2d9a0eb4cab1387baba5e3b78b60b44ab230957d187f3ddbe0b69ac7ab550"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-declares-74-medicines-apis-and-devices-samples-not-of-standard-quality-in-december-163181",
+   "file": "c3c376fc79948461b774b3a33947c93e.html",
+   "sha256": "45f7889737ae87e289051d8e7f43daace9a109477ade55b37825f6520df6cc90"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-flags-112-drug-batches-including-telmisartan-pantoprazole-cefixime-glimepiride-as-not-of-standard-quality-157440",
+   "file": "51e81676069c0b5a44e97788b9286855.html",
+   "sha256": "4473b15f58d6650fefd7ea2686df7507f9d60e466ce069bf3dc3aedb7674d350"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-flags-68-drug-batches-including-albendazole-meropenem-as-not-of-standard-quality-in-january-165248",
+   "file": "3a490c2b77a7c1f590275b58ab447311.html",
+   "sha256": "4212423afd1847a9be11280112a4d2c6ccf2fb2561e780559561291d7a4a6c8a"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-flags-7-batches-of-popular-medicines-as-purportedly-spurious-in-december-163217",
+   "file": "62ada196fc5b9b0a14326cbea5c4b9c7.html",
+   "sha256": "2981517842e7cd020e2209d8ca429d771d839db9b2db6257d9f1fca7e83d9bcb"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-flags-besto-cof-cough-syrup-as-spurious-raipur-drug-lab-claims-batch-not-made-by-listed-firm-157457",
+   "file": "488eb9e22e78370ad643710c029630ef.html",
+   "sha256": "02db2b36c75c5d99e74a67ad565b467f97df0988cc8aa8fe92ab95beef2099f7"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-flags-pan-40-augmentin-batches-as-spurious-in-november-2024-alert-140771",
+   "file": "1eb32157cd31ed89e2f73ffdab76625e.html",
+   "sha256": "4e09e687df44bfadd484898038b57f7ede90f343bdc20bb60dfc419ea2c3517e"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-flags-popular-pantoprazole-telmisartan-batches-as-spurious-in-november-alert-161144",
+   "file": "4a1591325576ef24c22b8d59b546969e.html",
+   "sha256": "d9d7554bb9e8093ff54e5d9c404edbfebadec2217367dd4f7c2fb69ffdf8840a"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco-flags-ursodeoxycholic-acid-tablets-batch-as-purportedly-spurious-171268",
+   "file": "dcec89079d6796a05be3358b1f5a3b93.html",
+   "sha256": "095318a29594106c46d9846c8f318d8e840959a85f0da89e37f24c068952fcd4"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/46-drug-batches-fail-cdsco-quality-test-in-july-details-154211",
+   "file": "442a52b456babcc8b23d25f4c5ed580a.html",
+   "sha256": "51dfd90915cb2a4d6737f194d0e7f01e29d4f2f26ca310e366b51549514f2e0e"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/48-drug-batches-fail-quality-tests-in-cdscos-march-2026-nsq-alert-169303",
+   "file": "7b529611ce50902ddda5dd8d614aad35.html",
+   "sha256": "2a452c1f7e66eb10effc4be29f2a8a40bab6886f3e0a958e3b1ed2c80b7b12ba"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/94-drug-medical-product-batches-fail-cdsco-quality-tests-in-august-155587",
+   "file": "3e3bdaa9812734f834eecf99fcab00ba.html",
+   "sha256": "78e8488d1d887f44dbff7557c5715df7d1683ff07b1824a34a1bcf291b070980"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/cdsco-flags-27-drug-batches-including-paracetamol-ibuprofen-levetiracetam-as-not-of-standard-quality-175531",
+   "file": "1663e9001806e50796d9d7ba1d16e81b.html",
+   "sha256": "95e62aab5bb01fd44bf27cef3b195b515564746971ab5da002c30a825130224a"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/cdsco-flags-4-drug-batches-as-suspected-spurious-in-february-2026-alert-167128",
+   "file": "ec34e1a27ea497ed4dd99732c5935f2b.html",
+   "sha256": "58a3f5aac433ba7e988fae49b3f04fc06de491fe643a703bc7bec72b4b8ca5ca"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/cdsco-flags-5-batches-of-widely-used-drugs-including-azithral-500-telma-am-as-potentially-spurious-159434",
+   "file": "d7850c87c83013734beb1d31836cf0c0.html",
+   "sha256": "bc1b17eb2eb5a1e0ea5b142f7403780190eb1faa58d2f5c40f333ad8a6d6ca54"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/cdsco-flags-8-batches-of-spurious-medicines-including-popular-brands-augmentin-pan-40-154210",
+   "file": "d4616c238f46dff4c5c2ba6fe28413a8.html",
+   "sha256": "0146f709d5596d3fa5be620b91407f7b5f989824e26068daa71fdfd2aefe3147"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/cdsco-flags-nandrolone-injection-as-possibly-spurious-after-bihar-testing-batch-under-investigation-148817",
+   "file": "806db119417bd882447f5b1cbe8aec91.html",
+   "sha256": "3527481dfc69395e2216d55de88b3f2992e9ad1ae5ddd872a374f6cd905c23d0"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/nsq-drug-alert-60-batches-including-paracetamol-cefixime-telmisartan-fail-cdsco-quality-tests-in-february-167138",
+   "file": "587a5d1bed907d619411559105171797.html",
+   "sha256": "33a8800b3fa30054a0336706961a0918b60eac243dd8e74e456e3f9ecd4e753f"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/spurious-drugs-alert-diazepam-pan-40-and-pan-d-capsules-under-investigation-155660",
+   "file": "a1211b74b3227143ed557497b8d89252.html",
+   "sha256": "fd93f9971102504c94bfa2af63835dead18cb2cb6fef15e6dba964e9c19b22b4"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/state-drug-alert-130-batches-found-not-of-standard-quality-in-june-no-data-received-from-delhi-gujarat-up-152090",
+   "file": "87f3ddc91eb8d357bb298cc63b9fe606.html",
+   "sha256": "632055c89ca3b7360fb417176c0fa46d229ab2737352a076632d4b94a9364a9f"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/state-drug-alert-148-medicine-samples-fail-cdsco-quality-tests-in-october-159564",
+   "file": "c5c47863ec766d749d0d63b9bd8468e6.html",
+   "sha256": "f4e03427311d2d697fd77e99648ad4a257c303b97e998ae2e6e2736b23c57fa4"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/state-drug-alert-cdsco-flags-128-batches-including-paracetamol-dapagliflozin-150427",
+   "file": "ae290d5f753e31c8c5f9032ac338ddbd.html",
+   "sha256": "4527864543288847929fad1b993ea2665164a61ecefb148e621ac92919ec865f"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/state-drug-alert-cdsco-flags-199-samples-including-paracetamol-pantoprazole-cefixime-as-not-of-standard-quality-177878",
+   "file": "07456653094002839922f075802be1b3.html",
+   "sha256": "92639493bb047c8b2dcfd4b21040bb8240980292fbe6184a4b85eb9805a8c3c0"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/state-drug-alert-ciprofloxacin-lorazepam-albendazole-among-97-nsq-samples-flagged-in-july-154257",
+   "file": "5cd1a829f235a2f83907b9cb26d0ab84.html",
+   "sha256": "333c2a822d289d7e7199ddf794348c14aaa02b8f0755a52b7530b0ff6dbd9e45"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cdsco/suspected-spurious-buprenorphine-injection-batch-under-scanner-cdsco-launches-investigation-169200",
+   "file": "c6b495bad0f5b366b105918528a4be99.html",
+   "sha256": "bbe15c933cbf5e75971affa3c90a9d3e7b01055b8257358bb21efefe0f9f443a"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/drug-alert-41-drug-samples-including-ciplas-tofajak-tablets-fail-to-qualify-cdsco-test-140989",
+   "file": "684992c00f8a7f9ed46a6c411923843c.html",
+   "sha256": "97ae4411cc2c7aae1098787f0136478ec0657c935379e51caa94cf368907f65f"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/drug-alert-47-drug-samples-fail-to-clear-cdsco-test-1-declared-spurious-145785",
+   "file": "e64f6b9c33d8cbac2d83ed3435e2ea0d.html",
+   "sha256": "48c1db6f2d4d27ff729d321f1e45ca7e03225b6770227a18a4c00b7eab0e5eb9"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/drug-alert-70-drug-samples-fail-to-clear-cdsco-test-1-declared-spurious-147190",
+   "file": "4ad42e77ca10237f6c58f091d870bbe5.html",
+   "sha256": "7b63fc4810cecf136d3342c664def4a627018b56c5207439217a26bb335bee3e"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/drug-alert-cdsco-flags-51-formulations-as-not-of-standard-quality-142207",
+   "file": "87779aeae1b860e5c82bc4635d51b7c6.html",
+   "sha256": "ece44707da2f0be92aff87615106e0fe479b921b8c3ac8b04090123ef116b214"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/drug-alert-cdsco-flags-52-formulations-as-not-of-standard-quality-144329",
+   "file": "4335f8b13ff78eef3780ab934f4049ec.html",
+   "sha256": "73f7dc76232e001af2b0d11677c485295fceb022a46016495981e7bd214f4b42"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/drug-alert-cdsco-flags-56-formulations-as-not-of-standard-quality-138992",
+   "file": "c106e341b5a28cf1638c555481345828.html",
+   "sha256": "a84bb6deccf19ff5504821f35d970641beebb49f99acc6d3559b324fe4ea84b0"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/haryana-fda-arrests-2-more-in-suspected-spurious-telma-am-racket-4-held-180290",
+   "file": "f6019e230a84864bfbd1808613e7473f.html",
+   "sha256": "2e6da01512be1c2831c3ff545ed47a7cb7455a09693afb08d4c646eae55431d2"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/health-ministry-proposes-immediate-licence-suspension-for-substandard-drugs-details-182976",
+   "file": "4e0120b152800a641e31803dfcf5781f.html",
+   "sha256": "aebf5190ca451b31ea394b2ab475bb03de4cc4fe52d3be224aecea512b2bf7c9"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/inducare-pharma-faces-fresh-licence-cancellation-over-substandard-drugs-metronidazole-violations-183989",
+   "file": "8b2363e695a438fd9c89280fec4e1c5f.html",
+   "sha256": "4e9b830d385aec08d78cc1e08d3a6ca6f8364447cccc3af9e6b06271e675b289"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/karnataka-minister-seeks-stricter-criminal-action-against-spurious-drug-makers-considers-murder-charges-179594",
+   "file": "7219c33cd335aee3b2a6e2c369424782.html",
+   "sha256": "39e74625aedbebedbc39aaa9baba2803c86b5bd3abdad510e0d0b275272df13f"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/maharashtra-fda-cancels-skyline-impex-licences-after-alleged-spurious-peptide-export-178961",
+   "file": "d22f64a43f6475924d571fbfb173f925.html",
+   "sha256": "54ea42895befd13ccd9684c09e2adf05a83d7fa87ef428422889fb8ab24aadff"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/pharma-firm-blacklisted-in-goa-over-alleged-spurious-anti-snake-venom-supply-165908",
+   "file": "42deb1c95310f430e2e339cc030f3aaf.html",
+   "sha256": "f6313bc6a4f2b5f6c0611314f6c94c6270b392440d84ee7358048a22d5549478"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/punjab-bans-112-substandard-drugs-after-cdsco-warning-157610",
+   "file": "269986cb8e08c98b350e3cea355de2c0.html",
+   "sha256": "32699a87eaff35baf1c079b468713d1f34c7e8f36ebb5c6b9702456386fecef9"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/punjab-govt-sets-up-advisory-council-warns-zero-tolerance-on-spurious-drugs-158922",
+   "file": "6d720daad862898e626aeea1edbf21b0.html",
+   "sha256": "ac8b9aca77b0414666df17abe0bc5cf2f7cdc5e70a356519b640f7a06fcc20b1"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/rajasthan-drug-control-flags-cefixime-tapentadol-among-8-nsq-medicines-in-july-176548",
+   "file": "901ed1dcda0991f265942765c908bcb9.html",
+   "sha256": "3f06def278c1cd9a136ca07e208f9ff30590b44bba6ef909e9987d5dd67931bd"
+  },
+  {
+   "type": "html",
+   "url": "https://medicaldialogues.in/news/industry/pharma/telangana-drug-authority-reports-42420-inspections-186-nsq-drugs-between-2024-2025-minister-orders-action-153925",
+   "file": "1a78ff984dd5949e043e04a85cc31029.html",
+   "sha256": "11f6acd157f08cc8d3b95c14fe477f35a43ce78af96ca90a0c6c22de41045697"
+  },
+  {
+   "type": "pdf",
+   "url": "https://medicaldialogues.in/pdf_upload/nsq-alert-for-the-month-of-january-2025-277058.pdf",
+   "file": "75f927ab7af803ccc4d8036157fc5a2f.pdf",
+   "report_month": "2025-01",
+   "sha256": "2507e55b9aeac5d2ea2ad74675ee99a01d37f37ab6bb283430b6351b5296497f"
+  },
+  {
+   "type": "pdf",
+   "url": "https://medicaldialogues.in/pdf_upload/state-nsq-alert-for-the-month-of-january-2025-276688.pdf",
+   "file": "9d10843c07742df77adb9d1d41bc513b.pdf",
+   "report_month": "2025-01",
+   "sha256": "db4fd6b5eb485d04d4c879e3f9f9d22f0b58f6fc0c1fd4732cf26da0b01be7aa"
+  },
+  {
+   "type": "pdf",
+   "url": "https://medicaldialogues.in/pdf_upload/nsq-alert-for-the-month-of-feb-2025-280934.pdf",
+   "file": "04d6f520d99781c3ee6c115f71d3ed33.pdf",
+   "report_month": "2025-02",
+   "sha256": "167371d7ead3be9724f89f9714e2e5a7ac7a06e9303704edd6d37e4bada50064"
+  },
+  {
+   "type": "pdf",
+   "url": "https://medicaldialogues.in/pdf_upload/state-nsq-t-for-the-month-of-february-2025-1-281538.pdf",
+   "file": "7515a77d07be165afb38a3e1e2507b6d.pdf",
+   "report_month": "2025-02",
+   "sha256": "288824ec597a07f31db931a849b20ab7e46ee404cba10abacc4cd2e873ee0109"
+  },
+  {
+   "type": "pdf",
+   "url": "https://medicaldialogues.in/pdf_upload/stat2025-284675.pdf",
+   "file": "fb7ed66437a9e5de7811aea8ca196f31.pdf",
+   "report_month": "2025-03",
+   "sha256": "13936dbae6b67edb4834d620dd02e0fa45fb086bc6521420d40262d7ccbc97b5"
+  },
+  {
+   "type": "pdf",
+   "url": "https://medicaldialogues.in/pdf_upload/cdsco-nsq-alert-for-the-month-of-april-2025-1-287801.pdf",
+   "file": "d9faec44f85851e6c54913cc7530e88a.pdf",
+   "report_month": "2025-04",
+   "sha256": "0b97f83719198cf8202c5caba4a5feecfd20f49175732cd6ebeef4944e612c82"
+  }
+ ]
+}
