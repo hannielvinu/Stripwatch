@@ -169,6 +169,12 @@ def main() -> None:
         json.dump({"sources": sorted(sources), "records": len(recs), "built": a.today, "last_run": None}, f, indent=1)
     with open(os.path.join(a.out, "stats.json"), "w") as f:
         json.dump(stats, f, ensure_ascii=False, indent=1)
+    insight = {"records": stats["records"], "months": stats["report_months"]["count"],
+               "share_pct": round(100 * stats["still_in_date_when_published"]["share"], 1),
+               "median_left": stats["months_left_when_published"]["median"],
+               "median_lag": int(stats["months_from_manufacture_to_flag"]["median"])}
+    with open(os.path.join(ROOT, "frontend", "insight.json"), "w") as f:
+        json.dump(insight, f)
     s = {k: v for k, v in stats.items() if k not in ("per_source", "pdf_cross_check")}
     print(json.dumps(s, indent=1))
     print("pdf_cross_check", json.dumps(stats["pdf_cross_check"], indent=1))

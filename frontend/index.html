@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stripwatch: the medicine recall India never had</title>
+<meta name="description" content="Photograph your medicine strips once. Stripwatch checks every batch against India's official failed-medicine lists and warns your family the day one is flagged.">
+<meta name="theme-color" content="#0b3d3a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#/" aria-label="Stripwatch home">
+    <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="9" width="34" height="22" rx="11" fill="currentColor" opacity=".18"/><rect x="3" y="9" width="34" height="22" rx="11" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="14" cy="20" r="4.2" fill="currentColor"/><circle cx="26" cy="20" r="4.2" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24.4 20.2l1.2 1.3 2.4-2.8" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+    <span>Stripwatch</span>
+  </a>
+  <nav class="langs" aria-label="Language">
+    <button type="button" data-lang="en" lang="en">English</button>
+    <button type="button" data-lang="hi" lang="hi">हिंदी</button>
+    <button type="button" data-lang="ta" lang="ta">தமிழ்</button>
+  </nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<div id="live" class="sr-only" aria-live="assertive"></div>
+<footer class="foot">
+  <p data-i18n="foot1">Stripwatch reads the public lists of India's medicine regulator (CDSCO). Not on a list does not mean a medicine is safe. This is not medical advice.</p>
+  <p><a href="#/about" data-i18n="aboutLink">How it works and where the data comes from</a></p>
+</footer>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
