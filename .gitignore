@@ -1,0 +1,12 @@
+data/raw/*
+!data/raw/manifest.json
+.local/
+.packaged.yaml
+.selftest-token
+.ingest-out.json
+__pycache__/
+*.pyc
+backend/pypdf/
+backend/pypdf-*.dist-info/
+node_modules/
+eval/photos/private/
