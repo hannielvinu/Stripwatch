@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../frontend/fonts.css"><style>
+@page{size:A4;margin:0}body{margin:0;font:10pt/1.42 Inter,sans-serif;color:#102a29}
+.p{width:210mm;height:297mm;box-sizing:border-box;padding:12mm 14mm}
+h1{font:800 24pt/1.05 Poppins;margin:0;color:#0b3d3a}.t{font:600 12pt Poppins;color:#0f766e;margin:2px 0 8px}
+.c{border:1.5px solid #d9dfdc;border-radius:12px;padding:8px 12px;margin:7px 0}.c h2{font:700 11.5pt Poppins;margin:0 0 3px;color:#0b3d3a}.c h2 span{float:right;background:#0b3d3a;color:#ffd98a;border-radius:99px;padding:0 9px;font-size:9.5pt}
+ul{margin:2px 0;padding-left:16px}li{margin:1px 0}b{color:#0b3d3a}
+.links{background:#0b3d3a;color:#fff;border-radius:12px;padding:8px 12px;font-size:9.5pt}.links a{color:#ffd98a}
+table{border-collapse:collapse;width:100%;font-size:8.8pt}td,th{border-bottom:1px solid #d9dfdc;padding:3px 5px;text-align:left}th{color:#4d625f}
+</style></head><body><div class="p">
+<h1>Stripwatch</h1><div class="t">The medicine recall India never had · Campus to Cloud Hackathon (AWS × Techfest IIT Bombay) · Team leader: Hanniel Vinu</div>
+<div class="links"><b style="color:#fff">Read first.</b> Code (public, MIT): <a href="https://github.com/hannielvinu/Stripwatch">github.com/hannielvinu/Stripwatch</a> · Demo video: Stripwatch_demo.mp4 (75 s) · Idea brief + build summary: Stripwatch_Idea_Brief_and_Build_Summary.pdf · Live AWS URL: in "Links" doc · One-command deploy with live self-test: deploy.sh</div>
+<p style="margin:8px 0 2px"><b>In one line:</b> every month India's medicine regulator lists batches that failed quality tests, but India has no recall law, so families who already bought them are never told. Stripwatch reads your medicine strips from one photo, checks every batch, and keeps watching: the day a new list names your batch, your family is warned in English, Hindi or Tamil.</p>
+<div class="c"><h2>Bharat Impact <span>30%</span></h2><ul>
+<li><b>Real, measured problem (government data):</b> 3,823 failed/fake/contaminated batch records from 26 monthly CDSCO lists (Jun 2024 – Oct 2026). <b>97.1%</b> were still in date when listed; median <b>13 months</b> of shelf life left; <b>2,443</b> flagged batches are still in date today.</li>
+<li><b>Life-or-death stakes:</b> Coldrif syrup batch SR-13 (diethylene glycol, child deaths in 2025) is in our index; it was listed with 18 months left.</li>
+<li><b>Serves the majority:</b> every household keeps a medicine box. Built for Indian users: no install, no login, cheap phones, English + Hindi + Tamil, results read aloud for elders, WhatsApp sharing so children can watch their parents' medicines.</li></ul></div>
+<div class="c"><h2>Working AWS Build <span>25%</span></h2><ul>
+<li><b>Serverless, event-driven, ap-south-1:</b> CloudFront (+OAC, security headers, CloudFront Function) → API Gateway HTTP API (throttled) → Lambda (Python 3.12, arm64); <b>Amazon Bedrock (Nova)</b> reads strips; <b>S3</b> versioned index cached in memory; <b>DynamoDB</b> boxes + reverse batch watches; <b>EventBridge Scheduler</b> daily 06:30 IST ingest; <b>SES</b> alerts; <b>Polly</b> voice. Infrastructure as code (SAM, cfn-lint clean), least-privilege IAM.</li>
+<li><b>Verified:</b> 37 automated tests pass (parsing, matching, alert loop, API); parser recall 99.8% vs each list's stated count (36/41 exact); PDF vs HTML agreement 96/96 on central-lab lists; deploy.sh ends with a live self-test of Bedrock, Polly and the index.</li></ul></div>
+<div class="c"><h2>Innovation <span>25%</span></h2><ul>
+<li><b>New question, not a lookup:</b> existing tools (CDSCO PDFs, MedicineWatch, MedCheck, SafeDose) check once, at purchase, when a batch is almost never listed yet (flagging takes ~9 months). Stripwatch is the only one that <b>watches after purchase and alerts the family</b>.</li>
+<li><b>AI where it helps, rules where it matters:</b> the AI only reads the print; deterministic tested rules decide matches (exact batch + product/expiry agreement; look-alike O/0, S/5 only ever "possible"). Never says "safe", never "stop your medicine".</li></ul>
+<table><tr><th></th><th>Reads a photo</th><th>Months of lists</th><th>Watches after purchase + alerts</th><th>Indian languages + voice</th><th>On AWS</th></tr>
+<tr><td><b>Stripwatch</b></td><td>✔ Bedrock</td><td>26</td><td>✔</td><td>✔ en/hi/ta</td><td>✔</td></tr>
+<tr><td>MedCheck (GitHub)</td><td>✔ local OCR</td><td>1</td><td>✘</td><td>✘</td><td>✘</td></tr>
+<tr><td>SafeDose / MedicineWatch</td><td>✘ typed</td><td>1 / ?</td><td>✘</td><td>✘</td><td>✘</td></tr></table></div>
+<div class="c"><h2>Demo &amp; Storytelling <span>20%</span></h2><ul>
+<li><b>Who:</b> a mother with a child's cough syrup; elders on BP/thyroid tablets; their son or daughter in another city. <b>How:</b> one photo → red/amber/green result with the government source → save the box → warned when a new list names the batch.</li>
+<li><b>Why the majority should care:</b> every family has a medicine box, and no one knows whether a batch in it has failed. The video shows the Coldrif SR-13 result, saving and sharing a box, and the Hindi and Tamil screens.</li></ul></div>
+<p style="font-size:8.5pt;color:#4d625f;margin:4px 0 0">Honest limits: photo-reading accuracy on real foil strips is not yet measured (users confirm each batch read); SES starts in sandbox; Polly has no Tamil voice (phone voice used). Not medical advice. AI coding assistant used in development; disclosed in the README.</p>
+</div></body></html>
