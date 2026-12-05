@@ -343,6 +343,26 @@
       await api(`/shelf/${id}/items?k=${encodeURIComponent(key)}`, { method: "POST", body: Object.fromEntries(new FormData(e.target)) });
       box(token);
     });
+    // Live watch: while this page is open, re-check every 10 s; a new alert buzzes, speaks and re-renders.
+    clearInterval(state.poll);
+    const seen = data.alerts.length;
+    state.poll = setInterval(async () => {
+      if (!location.hash.includes(token)) { clearInterval(state.poll); return; }
+      try {
+        const fresh = await api(`/shelf/${encodeURIComponent(id)}?k=${encodeURIComponent(key)}`);
+        if (fresh.alerts.length > seen) {
+          clearInterval(state.poll);
+          const a = fresh.alerts[fresh.alerts.length - 1];
+          buzz([300, 120, 300, 120, 600]);
+          await box(token);
+          const banner = document.createElement("div");
+          banner.className = "alert live"; banner.setAttribute("role", "alert");
+          banner.textContent = "⛔ " + t("v_match") + ": " + a.record.product + " · " + a.record.batch;
+          main.prepend(banner);
+          speak(t("talkSay_match", { product: a.record.product, batch: String(a.record.batch).split("").join(" "), kind: t("k_" + a.record.kind) }));
+        }
+      } catch { /* keep polling */ }
+    }, 10000);
   }
 
   function about() {
@@ -357,6 +377,25 @@
     </section>`);
   }
 
+  function presenter() {
+    const boxes = store.get("boxes", []);
+    view(`<section class="panel"><h1>Presenter</h1>
+      <p class="muted">Replays a real, already-published government list through the alert loop, as the daily job does when a new list arrives.</p>
+      <form id="pf" class="form">
+        <label>Presenter token<input name="token" value="${esc(store.get("ptoken", ""))}" class="mono"></label>
+        <label>List month (YYYY-MM)<input name="month" value="2026-10" class="mono"></label>
+        <label>Box (optional; default: all boxes)<input name="shelf" value="${esc((boxes[0] || "").split(".")[0])}" class="mono"></label>
+        <button class="btn primary xl wide">Replay this list now</button>
+      </form><pre id="pout" class="muted"></pre></section>`);
+    $("#pf").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const fd = Object.fromEntries(new FormData(e.target)); store.set("ptoken", fd.token);
+      const r = await fetch("/api/admin/replay", { method: "POST", headers: { "content-type": "application/json", "x-selftest-token": fd.token },
+        body: JSON.stringify({ month: fd.month, shelf: fd.shelf || undefined }) });
+      $("#pout").textContent = JSON.stringify(await r.json(), null, 1);
+    });
+  }
+
   // ------------------------------------------------------------------ router
   function route() {
     applyLang();
@@ -367,6 +406,7 @@
     if (h === "type") return typeForm();
     if (h === "results") return renderResults();
     if (h === "about") return about();
+    if (h === "presenter") return presenter();
     if (h.startsWith("box/")) return box(h.slice(4));
     if (h.startsWith("verified/")) {
       const ok = h.endsWith("ok");

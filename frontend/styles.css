@@ -126,3 +126,6 @@ details summary { cursor: pointer; font-weight: 700; min-height: 44px; display: 
 .prose p { font-size: 18px; }
 .foot { max-width: 720px; margin: 0 auto; padding: 18px 16px 40px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
 @media (min-width: 640px) { .actions { grid-template-columns: 1fr 1fr; } .actions .btn:first-child { grid-column: 1 / -1; } }
+.alert.live { position: sticky; top: 8px; z-index: 5; font-size: 20px; padding: 16px; box-shadow: 0 8px 24px rgba(180,35,24,.35); animation: pulse 1s ease-in-out 3; }
+@keyframes pulse { 50% { transform: scale(1.03); } }
+@media (prefers-reduced-motion: reduce) { .alert.live { animation: none; } }
