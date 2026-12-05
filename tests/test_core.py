@@ -247,3 +247,21 @@ def test_api_rejects_bad_input(api):
     assert call(api, "POST", "/api/shelf", {"items": [{"batch": "1"}], "consent": True, "email": "bad"})[0] == 400
     assert call(api, "GET", "/api/selftest")[0] == 403
     assert call(api, "GET", "/api/nope")[0] == 404
+
+
+def test_replay_month_alerts_a_box_once(store):
+    sid, _ = store.create_shelf("hi", None)
+    store.add_item(sid, {"product": "Coldrif", "batch": "SR-13"})
+    sent = ingest.replay_month(store, "2025-10", lambda a, s: "app")
+    assert [x["shelf"] for x in sent] == [sid]
+    assert ingest.replay_month(store, "2025-10", lambda a, s: "app") == []  # never twice
+
+
+def test_api_replay_needs_token(api, monkeypatch):
+    assert call(api, "POST", "/api/admin/replay", {"month": "2025-10"})[0] == 403
+    monkeypatch.setenv("SELFTEST_TOKEN", "t0k")
+    code, b = call(api, "POST", "/api/shelf", {"items": [{"product": "PAN 40", "batch": "25444650"}], "consent": True})
+    code, r = call(api, "POST", "/api/admin/replay", {"month": "2026-10", "shelf": b["shelf"]}, headers={"x-selftest-token": "t0k"})
+    assert code == 200 and len(r["alerts"]) == 1 and r["alerts"][0]["verdict"] == "match"
+    code, g = call(api, "GET", f"/api/shelf/{b['shelf']}", query={"k": b["key"]})
+    assert len(g["alerts"]) == 1

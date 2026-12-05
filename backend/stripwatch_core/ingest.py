@@ -145,6 +145,28 @@ def run(store, notify_fn, now: float | None = None) -> dict:
     return {"new_records": len(new), "alerts": sent, "sources_checked": len(log), "log": log}
 
 
+def replay_month(store, month: str, deliver_fn, shelf_id: str | None = None, now: float | None = None) -> list[dict]:
+    """Run the alert step for one already-published monthly list, as if it had just arrived.
+
+    Used to demonstrate the alert loop on a real list (e.g. at a live demo) without inventing data.
+    Families already alerted for a record are not alerted again.
+    """
+    now = now or time.time()
+    _, _ = store.index()
+    recs = [r for r in store._cache.get("records", []) if r.get("report_month") == month]
+    sent = []
+    for a in alerts_for(recs, store):
+        if shelf_id and a["shelf"] != shelf_id:
+            continue
+        shelf = store.get(f"S#{a['shelf']}", "META") or {}
+        channel = deliver_fn(a, shelf)
+        store.put(f"S#{a['shelf']}", f"A#{a['record']['id']}", {"record": json.dumps(a["record"], ensure_ascii=False)[:4000],
+                                                                 "verdict": a["verdict"], "item": a["item"].get("batch", ""),
+                                                                 "sent": int(now), "channel": channel or "app", "replay": month})
+        sent.append({"shelf": a["shelf"], "batch": a["record"]["batch"], "verdict": a["verdict"], "channel": channel})
+    return sent
+
+
 def check_shelf_now(store, shelf_id: str) -> list[dict]:
     """Verdicts for every item on a shelf against the current index (used when a family opens their link)."""
     idx, _ = store.index()

@@ -89,3 +89,18 @@ def speak(text: str, lang: str, bucket: str | None = None) -> tuple[bytes | None
     if s3:
         s3.put_object(Bucket=bucket, Key=key, Body=audio, ContentType="audio/mpeg")
     return audio, key
+
+
+def deliver(alert: dict, shelf: dict) -> str:
+    """Send one alert: email if the family confirmed an address, otherwise it waits on their box page."""
+    lang = shelf.get("lang", "en")
+    subject, text = alert_text(alert["record"], alert["item"], lang)
+    if shelf.get("email") and shelf.get("email_verified") and os.environ.get("ALERT_FROM"):
+        site = os.environ.get("SITE_URL", "").rstrip("/")
+        link = f"{site}/#/box/{alert['shelf']}.{shelf.get('link_key', '')}"
+        try:
+            send_email(shelf["email"], subject, text, link, alert["record"].get("source_url"))
+            return "email"
+        except Exception as e:  # noqa: BLE001
+            print("email failed", repr(e))
+    return "app"

@@ -26,7 +26,7 @@ import traceback
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from stripwatch_core import notify, reader  # noqa: E402
-from stripwatch_core.ingest import check_shelf_now  # noqa: E402
+from stripwatch_core.ingest import check_shelf_now, replay_month  # noqa: E402
 from stripwatch_core.normalize import months_between  # noqa: E402
 from stripwatch_core.store import from_env, hash_secret  # noqa: E402
 
@@ -271,6 +271,20 @@ def h_selftest(event, _):
     return resp(200, out)
 
 
+def h_replay(event, _):
+    """Presenter-only: replay a real published monthly list through the alert loop (token required)."""
+    token = os.environ.get("SELFTEST_TOKEN")
+    if not token or (event.get("headers") or {}).get("x-selftest-token") != token:
+        return err(403, "forbidden", "presenter token required")
+    data = body_json(event)
+    month = str(data.get("month") or "")
+    if not re.match(r"^\d{4}-\d{2}$", month):
+        return err(400, "bad_month", "month must be YYYY-MM")
+    shelf = data.get("shelf") if re.match(r"^[0-9a-f]{12}$", str(data.get("shelf") or "")) else None
+    sent = replay_month(store(), month, notify.deliver, shelf)
+    return resp(200, {"month": month, "alerts": sent})
+
+
 ROUTES = [
     ("GET", re.compile(r"^/api/stats$"), h_stats),
     ("POST", re.compile(r"^/api/read$"), h_read),
@@ -282,6 +296,7 @@ ROUTES = [
     ("GET", re.compile(r"^/api/verify$"), h_verify),
     ("POST", re.compile(r"^/api/speak$"), h_speak),
     ("GET", re.compile(r"^/api/selftest$"), h_selftest),
+    ("POST", re.compile(r"^/api/admin/replay$"), h_replay),
 ]
 
 
